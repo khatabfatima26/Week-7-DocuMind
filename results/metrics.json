@@ -1,0 +1,252 @@
+{
+ "generation": {
+  "fixed": {
+   "strategy": "fixed",
+   "llm": "ollama/qwen3:4b-instruct",
+   "answerable": {
+    "n": 40,
+    "answered": 37,
+    "false_refusals": 3,
+    "citation_correct_page": 1.0,
+    "citation_precision": 0.919,
+    "no_citation": 0,
+    "ragas_scored": 37,
+    "faithfulness": 0.925,
+    "answer_relevancy": 0.929,
+    "semantic_similarity": 0.822,
+    "context_precision": 0.301,
+    "context_recall": 0.986,
+    "mean_seconds": 69.758,
+    "mean_tokens": 1484.405
+   },
+   "out_of_scope": {
+    "n": 10,
+    "refused": 10,
+    "refused_by_retrieval": 8,
+    "refused_by_llm": 2,
+    "hallucinated": []
+   },
+   "urdu": {
+    "n": 5,
+    "answered": 4,
+    "answered_in_urdu": 4,
+    "citation_correct_page": 4,
+    "search_queries": [
+     "What is the minimum temperature that should be recorded in a notebook?",
+     "How many germ-free plaster pieces should be kept in a first aid box?",
+     "What is a worker who works alone called?",
+     "How many days of absence from work due to injury need to be reported under RIDDOR?",
+     "What are the six HSE administrative standards for mental stress in work?"
+    ]
+   }
+  },
+  "recursive": {
+   "strategy": "recursive",
+   "llm": "ollama/qwen3:4b-instruct",
+   "answerable": {
+    "n": 40,
+    "answered": 36,
+    "false_refusals": 4,
+    "citation_correct_page": 1.0,
+    "citation_precision": 0.907,
+    "no_citation": 0,
+    "ragas_scored": 36,
+    "faithfulness": 0.944,
+    "answer_relevancy": 0.927,
+    "semantic_similarity": 0.826,
+    "context_precision": 0.349,
+    "context_recall": 0.986,
+    "mean_seconds": 33.155,
+    "mean_tokens": 965.639
+   },
+   "out_of_scope": {
+    "n": 10,
+    "refused": 10,
+    "refused_by_retrieval": 8,
+    "refused_by_llm": 2,
+    "hallucinated": []
+   },
+   "urdu": {
+    "n": 5,
+    "answered": 4,
+    "answered_in_urdu": 4,
+    "citation_correct_page": 4,
+    "search_queries": [
+     "What is the minimum temperature that should be recorded in a notebook?",
+     "How many germ-free plaster pieces should be kept in a first aid box?",
+     "What is a worker who works alone called?",
+     "How many days of absence from work due to injury need to be reported under RIDDOR?",
+     "What are the six HSE administrative standards for mental stress in work?"
+    ]
+   }
+  }
+ },
+ "retrieval": {
+  "k": 5,
+  "n_questions": 40,
+  "strategies": {
+   "fixed": {
+    "chunks": 185,
+    "mean_chars": 808.0,
+    "median_chars": 999.0,
+    "modes": {
+     "Vector only": {
+      "hit@1": 0.775,
+      "hit@5": 0.95,
+      "mrr": 0.854
+     },
+     "BM25 only": {
+      "hit@1": 0.775,
+      "hit@5": 0.95,
+      "mrr": 0.831
+     },
+     "Hybrid (RRF)": {
+      "hit@1": 0.725,
+      "hit@5": 0.975,
+      "mrr": 0.84
+     },
+     "Hybrid + re-ranking": {
+      "hit@1": 0.925,
+      "hit@5": 0.975,
+      "mrr": 0.942
+     }
+    },
+    "top_rerank_answerable": [
+     5.51,
+     5.719,
+     -2.338,
+     6.965,
+     1.329,
+     9.75,
+     6.151,
+     9.754,
+     2.517,
+     8.394,
+     6.543,
+     4.557,
+     6.733,
+     9.692,
+     6.623,
+     1.306,
+     2.601,
+     4.326,
+     0.618,
+     5.489,
+     3.073,
+     4.359,
+     9.057,
+     7.535,
+     6.142,
+     4.225,
+     4.338,
+     8.428,
+     8.157,
+     8.468,
+     8.372,
+     6.404,
+     6.907,
+     5.843,
+     4.003,
+     4.661,
+     4.609,
+     5.872,
+     8.239,
+     6.74
+    ],
+    "top_rerank_out_of_scope": [
+     -10.582,
+     -6.719,
+     -11.054,
+     -11.056,
+     -8.969,
+     -2.508,
+     -8.39,
+     -10.584,
+     3.51,
+     -10.619
+    ]
+   },
+   "recursive": {
+    "chunks": 364,
+    "mean_chars": 464.9,
+    "median_chars": 551.0,
+    "modes": {
+     "Vector only": {
+      "hit@1": 0.775,
+      "hit@5": 0.95,
+      "mrr": 0.84
+     },
+     "BM25 only": {
+      "hit@1": 0.75,
+      "hit@5": 0.95,
+      "mrr": 0.829
+     },
+     "Hybrid (RRF)": {
+      "hit@1": 0.775,
+      "hit@5": 0.975,
+      "mrr": 0.845
+     },
+     "Hybrid + re-ranking": {
+      "hit@1": 0.925,
+      "hit@5": 0.95,
+      "mrr": 0.938
+     }
+    },
+    "top_rerank_answerable": [
+     3.635,
+     6.387,
+     -2.292,
+     8.268,
+     -0.119,
+     10.114,
+     5.945,
+     10.511,
+     2.148,
+     7.935,
+     7.069,
+     6.973,
+     7.375,
+     9.263,
+     6.544,
+     5.238,
+     3.073,
+     8.095,
+     5.18,
+     5.731,
+     5.414,
+     4.856,
+     8.882,
+     8.314,
+     5.319,
+     3.322,
+     9.368,
+     8.666,
+     9.839,
+     9.206,
+     8.665,
+     7.198,
+     7.945,
+     7.477,
+     7.095,
+     4.448,
+     4.708,
+     6.254,
+     8.163,
+     9.561
+    ],
+    "top_rerank_out_of_scope": [
+     -10.098,
+     -6.236,
+     -11.112,
+     -11.005,
+     -7.42,
+     -2.763,
+     -7.087,
+     -10.15,
+     3.348,
+     -10.662
+    ]
+   }
+  }
+ }
+}
