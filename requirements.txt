@@ -1,0 +1,17 @@
+# DocuMind app (FastAPI backend + Streamlit frontend). Tested with Python 3.12.
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+streamlit==1.68.0
+httpx==0.29.0
+langchain-core==1.9.4
+langchain-text-splitters==1.2.0
+langchain-google-genai==4.6.0
+langchain-openai==1.8.9
+chromadb==1.5.9
+fastembed==0.9.1
+rank-bm25==0.2.2
+pypdf==7.3.1
+pypdfium2==5.15.2
+numpy==2.5.5
+pandas==3.1.2

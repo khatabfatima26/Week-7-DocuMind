@@ -1,0 +1,6 @@
+# Evaluation + notebooks (on top of the app requirements)
+-r requirements.txt
+ragas==0.4.4
+datasets==5.2.0
+matplotlib==3.11.2
+notebook
